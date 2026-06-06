@@ -1,0 +1,10 @@
+# Ignore datasets
+COVID_19_Radiography_Database/
+kermany_train_test_split/
+
+# (Optional but recommended)
+*.ipynb_checkpoints
+__pycache__/
+*.pth
+*.h5
+*.pt
