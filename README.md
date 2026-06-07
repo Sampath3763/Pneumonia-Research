@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/venkatsaikondra/Pneumonia_Research"><img src="https://img.shields.io/badge/GitHub-Code-blue?logo=github" alt="GitHub"/></a>
+  <a href="https://github.com/Sampath3763/Pneumonia_Research"><img src="https://img.shields.io/badge/GitHub-Code-blue?logo=github" alt="GitHub"/></a>
   <a href="https://www.kaggle.com/datasets/mohamedasak/chest-x-ray-6-classes-dataset"><img src="https://img.shields.io/badge/Dataset-Kaggle-orange?logo=kaggle" alt="Kaggle"/></a>
   <img src="https://img.shields.io/badge/Framework-PyTorch-red?logo=pytorch" alt="PyTorch"/>
   <img src="https://img.shields.io/badge/Python-3.10-blue?logo=python" alt="Python"/>
@@ -767,7 +767,7 @@ If you use this work, please cite:
 ```bibtex
 @article{kondra2025mswensnet,
   title={MSW-EnsNet: A Class-Aware Weighted CNN Ensemble with Test-Time Augmentation for Multi-Class Pneumonia Classification from Chest X-rays},
-  author={Kondra, Venkat Sai and Kumar, Chintha Sampath and Reddy, Anudeep},
+  author={Kondra, Venkat Sai and Kumar, Chintha Sampath and Reddy},
   institution={VNR Vignana Jyothi Institute of Engineering and Technology},
   year={2025}
 }
@@ -781,7 +781,6 @@ If you use this work, please cite:
 |------|-------------|-------|
 | Venkat Sai Kondra | VNR VJIET, Hyderabad | venkatsaikondra67@gmail.com |
 | Chintha Sampath Kumar | VNR VJIET, Hyderabad | chinthasampath3763@gmail.com |
-| Anudeep Reddy | VNR VJIET, Hyderabad | cherukuanudeepreddy@gmail.com |
 
 ---
 
